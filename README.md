@@ -1,2 +1,2 @@
 # Dummy1
-Dummy repo
+Dummy project
